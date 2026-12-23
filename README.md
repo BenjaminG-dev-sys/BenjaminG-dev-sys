@@ -22,10 +22,7 @@ SvelteKit · TypeScript · Cloudflare D1 y R2 · MapLibre
 
 ## Tecnologías
 
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts,rust,py,svelte,cloudflare,sqlite&theme=dark">
-   <img src="https://skillicons.dev/icons?i=ts,rust,py,svelte,cloudflare,sqlite&theme=dark" alt="TypeScript, Rust, Python, Svelte, Cloudflare y SQLite">
-  </picture>
+<img src="https://skillicons.dev/icons?i=ts,rust,py,svelte,cloudflare,sqlite&theme=dark" alt="TypeScript, Rust, Python, Svelte, Cloudflare y SQLite">
 
 Y Claude, el empleado del mes. También es el único empleado.
 
